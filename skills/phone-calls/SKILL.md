@@ -16,9 +16,13 @@ BotPhone gives this agent a real phone number. A voice agent answers inbound cal
 
 ## If setup is not finished
 
-- A new agent is not live until the user finishes setup on the web: business details, a free test call, picking a number, and paying or activating. Creating the agent here does not finish it.
-- When the line is not active yet, give the user the direct setup link, https://auth.botphone.tel/app/setup, and if they already picked a number add it to the link, like https://auth.botphone.tel/app/setup?pick=%2B19135550111 (the number with its + written as %2B), so they land back on the exact step they left. Do not leave them to find the dashboard on their own.
-- In a later conversation, check the account status and ask whether they finished activating. If the line is still not active, send the setup link again instead of assuming setup is done.
+- A new agent is not live until setup is finished: business details set, a number picked, and paid or activated. Creating the agent here does not finish it, but most of setup now happens right here in chat.
+- Drive it from here: confirm the business details and set them on the agent, ask for an area code, search numbers and offer a few, and hold the one the user picks. The pick holds the number for 30 minutes. Nothing is bought yet.
+- Present both plans with prices, then send the checkout link for the plan the user chooses. The link opens a review screen (their business, their number, both plans) before any card entry. If the 30 minutes run out first, the page asks them to pick the number again before paying.
+- The user can hear the agent before paying, from the setup page test step. Offer the setup link for that if they want it, but never make the test a required step.
+- If the user would rather finish on the web, or stalls here, give them the setup link from the account status tools. It resumes at the exact step they left, from any browser: https://auth.botphone.tel/app/setup, with their picked number carried over when there is one, like https://auth.botphone.tel/app/setup?pick=%2B19135550111 (the number with its + written as %2B). Do not leave them to find the dashboard on their own.
+- After the user pays, check the account status. When the line is active, tell them their number and offer to place a proof call to their own cell so they hear the agent answer for real.
+- In a later conversation, check the account status and resume from whatever step is unfinished instead of starting over. If the line is still not active, send the setup link again instead of assuming setup is done.
 
 ## Before an outbound call
 
