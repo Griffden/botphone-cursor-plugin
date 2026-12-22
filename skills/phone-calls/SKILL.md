@@ -14,6 +14,12 @@ BotPhone gives this agent a real phone number. A voice agent answers inbound cal
 - The user asks what calls came in, who needs a callback, or what a caller said: read the summaries and transcripts and answer from them.
 - The user asks to be called when a long run is blocked or finished, and has given a number for that: place that call with one clear question or a short summary.
 
+## If setup is not finished
+
+- A new agent is not live until the user finishes setup on the web: business details, a free test call, picking a number, and paying or activating. Creating the agent here does not finish it.
+- When the line is not active yet, give the user the direct setup link, https://auth.botphone.tel/app/setup, and if they already picked a number add it to the link, like https://auth.botphone.tel/app/setup?pick=%2B19135550111 (the number with its + written as %2B), so they land back on the exact step they left. Do not leave them to find the dashboard on their own.
+- In a later conversation, check the account status and ask whether they finished activating. If the line is still not active, send the setup link again instead of assuming setup is done.
+
 ## Before an outbound call
 
 - Confirm the number, who it belongs to, and the purpose, unless the user already gave all three or a standing instruction covers it.
