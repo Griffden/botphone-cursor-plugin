@@ -12,6 +12,7 @@ This plugin is a thin wrapper. It points Grok Build at the hosted BotPhone MCP s
 - **Outbound calls.** Ask your agent to confirm an appointment, follow up with a lead, chase an invoice, or call a vendor. It places the call, holds the conversation, waits for the beep and leaves a voicemail if nobody answers, and reports the outcome back.
 - **Both directions on your own number.** Forward your existing business number to your BotPhone number for answering, and place outbound calls showing your own number. From the customer's point of view it is one business line, run by your agent.
 - **Transcripts in the editor.** Summaries, messages, and full transcripts come back through MCP, so your agent can act on what was said.
+- **Recording and greetings.** Optional call recording with playback in the dashboard, and per-agent inbound and outbound greetings you can change from chat.
 - **Saved-link texting.** During a call, the agent can text the caller a link you saved, like your booking page or menu. Texts people send to your number are saved and your agent can read them to you.
 
 ## Install
@@ -20,7 +21,9 @@ This plugin is a thin wrapper. It points Grok Build at the hosted BotPhone MCP s
 
 [Add BotPhone to Grok Build](cursor://anysphere.cursor-deeplink/mcp/install?name=botphone&config=eyJ1cmwiOiAiaHR0cHM6Ly9hdXRoLmJvdHBob25lLnRlbC9tY3AifQ==)
 
-Then sign in once and tap Allow. Pick your number and plan during signup.
+Then sign in once and tap Allow.
+
+Setup happens in chat: your agent searches available numbers, holds the one you pick, and sends you a checkout link to review the plan and pay. A test call is optional, before or after you pay.
 
 ### Manual
 
