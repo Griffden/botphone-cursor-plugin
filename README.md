@@ -1,10 +1,10 @@
-# BotPhone for Grok Build (formerly Cursor)
+# BotPhone for Grok Bot, Grok Build, and Cursor
 
-You build with Grok Build. BotPhone answers your business line while you do.
+BotPhone gives your AI agent a real phone number. From Grok Bot, Grok Build, and Cursor, set up in chat, BotPhone answers your business line while you work.
 
-Every missed call is a customer who called your competitor. BotPhone gives your agent its own phone number with a voice agent that picks up 24/7, answers from what you teach it, takes messages, warm-transfers the calls that matter to your cell, and places outbound calls for you. You read every summary and transcript back in the editor.
+Every missed call is a customer who called your competitor. BotPhone gives your agent its own phone number with a voice agent that picks up 24/7, answers from what you teach it, takes messages, warm-transfers the calls that matter to your cell, and places outbound calls for you. You read every summary and transcript back in chat.
 
-This plugin is a thin wrapper. It points Grok Build at the hosted BotPhone MCP server. There is no local server to run, no Twilio account to open, and no API key to paste into your config. You sign in once with OAuth.
+This plugin is a thin wrapper. It points Grok Bot, Grok Build, and Cursor at the hosted BotPhone MCP server. There is no local server to run, no Twilio account to open, and no API key to paste into your config. You sign in once with OAuth.
 
 ## What it does
 
@@ -39,7 +39,7 @@ Add this to `~/.cursor/mcp.json` (or `.cursor/mcp.json` in a project):
 }
 ```
 
-Restart Grok Build, open Customize, and sign in to BotPhone when prompted.
+Restart your app, open Customize, and sign in to BotPhone when prompted.
 
 ### Try it
 
